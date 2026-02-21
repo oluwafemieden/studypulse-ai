@@ -1,0 +1,17 @@
+{
+  "name": "studypulse-ai",
+  "version": "1.0.0",
+  "description": "AI Academic Early-Warning & Productivity Optimiser",
+  "private": true,
+  "scripts": {
+    "server": "cd server && node index.js",
+    "client": "cd client && npx vite --host",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "cd client && npm install && npx vite build",
+    "start": "cd server && NODE_ENV=production node index.js",
+    "setup": "cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
